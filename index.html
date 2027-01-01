@@ -30,11 +30,26 @@ main{max-width:560px;padding:calc(17px + env(safe-area-inset-top)) 16px calc(28p
 .goal-hero .goal-caption{color:#d0e2d4;font-size:13px;margin:0 0 12px}.goal-hero .goal-track{background:#ffffff25}.goal-hero .goal-fill{background:#e6c290}.goal-mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.mini-card{background:var(--paper);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);padding:14px;min-width:0}.mini-number{font:600 27px/1.15 var(--serif);letter-spacing:-.035em;white-space:nowrap}.mini-label{font-size:12px;font-weight:650;color:var(--muted);margin-top:4px}
 .goal-track{height:8px;background:#e6e9df;border-radius:10px;overflow:hidden}.goal-fill{height:100%;background:var(--green);border-radius:10px;transition:width .2s ease}.goal-line{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}.goal-line strong{font-size:14px}.goal-line span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.goal-block{padding:12px 0;border-bottom:1px solid #ecece5}.goal-block:last-child{border:0;padding-bottom:0}.goal-detail{font-size:12px;color:var(--muted);margin:6px 0 0}.goal-header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}.goal-header .count{margin-left:0}.goal-status{font-size:12px;font-weight:650;color:var(--green);margin:7px 0 0}.goal-status.behind{color:#9b5736}
 .monthly{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;margin:18px 0 3px}.month{min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}.month-tower{height:100px;width:100%;display:flex;align-items:end;justify-content:center}.month-plan{position:relative;width:100%;max-width:29px;background:#e5eadf;border-radius:5px 5px 2px 2px;overflow:hidden}.month-done{position:absolute;bottom:0;left:0;right:0;background:var(--green);border-radius:4px 4px 1px 1px}.month-label{font-size:10px;color:var(--muted);font-weight:650}.chart-legend{display:flex;align-items:center;gap:15px;font-size:11px;color:var(--muted);margin:10px 0 0}.chart-legend span{display:flex;align-items:center;gap:5px}.chart-swatch{width:10px;height:10px;border-radius:3px;background:var(--green)}.chart-swatch.planned{background:#e5eadf;border:1px solid #dce1d6}.next-milestone{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.milestone-date{font-size:13px;color:var(--muted)}.milestone-number{font:600 26px/1.1 var(--serif);color:var(--green);white-space:nowrap}.progress-note{font-size:12px;color:var(--muted);margin:10px 2px 0;line-height:1.5}
+
+.brand-right{display:flex;align-items:center;gap:10px}.backup-btn{display:flex;align-items:center;gap:6px;border:1px solid #cdd4c8;background:var(--paper);border-radius:11px;padding:8px 10px;min-height:42px;font-size:13px;font-weight:650;color:var(--green)}.backup-dot{width:7px;height:7px;border-radius:50%;background:var(--accent)}.backup-dot.ok{background:#42875b}.backup-dot.error{background:#ab4a39}.backup-panel{margin-bottom:14px}.backup-panel h2{margin:0 0 8px}.backup-status{font-size:13px;color:var(--muted);margin:0 0 10px;overflow-wrap:anywhere}.backup-status.ok{color:var(--green)}.backup-status.error{color:#9b5736}.backup-label{display:block;font-size:12px;font-weight:700;margin:8px 0 5px;color:var(--muted)}.backup-input{width:100%;min-height:44px;padding:10px;border:1px solid #cdd4c8;background:white;border-radius:10px;color:var(--ink)}.backup-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.backup-actions button,.backup-actions label{min-height:44px;padding:10px 12px;border:1px solid #ccd3c9;border-radius:11px;background:var(--green-light);font-size:13px;font-weight:650;color:var(--green);cursor:pointer;display:inline-flex;align-items:center;justify-content:center}.backup-actions .primary{border-color:var(--green);background:var(--green);color:white}.backup-divider{height:1px;background:var(--line);margin:14px 0}.backup-info{font-size:12px;color:var(--muted);line-height:1.5;margin:6px 0}.backup-info:empty{display:none}.backup-panel input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}.backup-panel .file-label:focus-within{outline:3px solid #a99a64;outline-offset:3px}.backup-account{font-size:13px;color:var(--ink);overflow-wrap:anywhere;margin:0 0 7px}.backup-status-summary{font-size:11px;color:var(--muted);text-align:right;margin:-12px 2px 12px}.backup-status-summary.ok{color:var(--green)}.backup-status-summary.error{color:#9b5736}
+@media(max-width:360px){.brand-right{gap:5px}.brand .year{display:none}.month-label{font-size:9px}.monthly{gap:3px}.mini-number{font-size:24px}}
 </style>
 </head>
 <body>
 <main>
-<header class="brand"><div class="wordmark"><span class="mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 15l3 3 5-6"/></svg></span>Daily Plan</div><span class="year">2027</span></header>
+<header class="brand"><div class="wordmark"><span class="mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 15l3 3 5-6"/></svg></span>Daily Plan</div><div class="brand-right"><span class="year">2027</span><button type="button" class="backup-btn" id="backup-toggle" aria-expanded="false" aria-controls="backup-panel"><span class="backup-dot" id="backup-dot"></span>Backup</button></div></header>
+<div id="backup-summary" class="backup-status-summary" role="status">On this device only</div>
+<section id="backup-panel" class="card backup-panel hidden" aria-labelledby="backup-title">
+  <h2 id="backup-title">Progress backup</h2><p id="backup-status" class="backup-status" role="status">On this device only.</p>
+  <div id="backup-login"><p class="backup-info">Sign in with your existing Daily email. Your current checkmarks are copied to your private cloud account. On a new phone, sign in with the same email to restore them.</p>
+    <label class="backup-label" for="backup-email">Email</label><input class="backup-input" type="email" id="backup-email" autocomplete="email" placeholder="Your Daily email" />
+    <div class="backup-actions"><button class="primary" type="button" id="send-code">Send sign-in code</button></div>
+    <div id="code-section" class="hidden"><label class="backup-label" for="backup-code">Email code</label><input id="backup-code" class="backup-input" type="text" autocomplete="one-time-code" inputmode="numeric" placeholder="Email code" maxlength="10"/><div class="backup-actions"><button type="button" class="primary" id="verify-code">Sign in</button></div></div>
+  </div>
+  <div id="backup-signed-in" class="hidden"><p id="backup-account" class="backup-account"></p><p class="backup-info">Automatically syncs after changes, when you reopen, and while online.</p><div class="backup-actions"><button class="primary" type="button" id="sync-now">Sync now</button><button type="button" id="sign-out">Sign out</button></div></div>
+  <div class="backup-divider"></div><h2>Download a backup</h2><p class="backup-info">Save a copy to Files or iCloud Drive. Importing adds checkmarks without deleting your current progress.</p>
+  <div class="backup-actions"><button type="button" id="export-backup">Export JSON</button><label class="file-label">Import JSON<input type="file" id="import-backup" accept=".json,application/json"/></label></div><p id="backup-feedback" class="backup-info" role="status"></p>
+</section>
 <div id="status" class="status" role="status">Loading your plan…</div>
 <div id="app" class="hidden">
 <nav class="view-nav" aria-label="Plan views"><button type="button" data-view="daily" aria-pressed="true">Daily</button><button type="button" data-view="reading" aria-pressed="false">Reading</button><button type="button" data-view="running" aria-pressed="false">Running</button></nav>
@@ -53,14 +68,15 @@ main{max-width:560px;padding:calc(17px + env(safe-area-inset-top)) 16px calc(28p
 <section id="running-view" class="hidden" aria-labelledby="running-goal-title">
 <p class="eyebrow">2027 goals</p><h1 id="running-goal-title" class="goal-title">Road to 26.2</h1><p class="goal-sub">Marathon training progress</p>
 <div id="running-goals"></div></section>
-<footer class="footer"><span id="updated"></span><br>Checkmarks are saved on this device only.<br><a href="https://github.com/jh124/daily-plan">Source repository</a></footer>
+<footer class="footer"><span id="updated"></span><br>Checkmarks stay private. Cloud backup is optional.<br><a href="https://github.com/jh124/daily-plan">Source repository</a></footer>
 </div>
 </main>
 <script type="module">
+import {createProgress} from "./progress-sync.mjs";
 const $=id=>document.getElementById(id), MS=86400000, first="2027-01-01", last="2027-12-31";
 let plan, chosen, records={}, activeView="daily";
-const KEY="daily-plan-checkmarks-2027";
-try{records=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
+const syncStore=createProgress({onRecords(value){records=value;if(plan&&chosen)render()},onStatus(state){showBackupStatus(state)}});
+records=syncStore.records();
 const stamp=d=>Date.parse(d+"T00:00:00Z"), shift=(d,n)=>new Date(stamp(d)+n*MS).toISOString().slice(0,10), inRange=d=>d>=first&&d<=last;
 const today=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).reduce((a,p)=>(a[p.type]=p.value,a),{}); 
 function todayISO(){let d=today();return d.year+"-"+d.month+"-"+d.day}
@@ -96,7 +112,7 @@ function updateProgress(){
 $("app").addEventListener("click",e=>{
  const tab=e.target.closest("[data-view]");if(tab){setView(tab.dataset.view);return}
  const row=e.target.closest(".row");
- if(row){const id=row.dataset.id, current=new Set(records[chosen]||[]);current.has(id)?current.delete(id):current.add(id);records[chosen]=[...current];try{localStorage.setItem(KEY,JSON.stringify(records))}catch{}row.setAttribute("aria-pressed",current.has(id));updateProgress();return}
+ if(row){const id=row.dataset.id;try{syncStore.toggle(chosen,id,!checked(id))}catch(e){$("backup-feedback").textContent="Could not save checkmark: "+e.message;$("backup-toggle").click()}return}
  const date=e.target.closest("[data-date]");if(date)setDate(date.dataset.date)
 });
 $("prev").addEventListener("click",()=>setDate(shift(chosen,-1)));$("next").addEventListener("click",()=>setDate(shift(chosen,1)));$("today").addEventListener("click",()=>setDate(todayISO()<first?first:todayISO()>last?last:todayISO()));$("date-input").addEventListener("change",e=>setDate(e.target.value));
@@ -162,7 +178,33 @@ function renderGoals(){
 
 async function load(){try{const res=await fetch("./plan.json",{cache:"no-store"});if(!res.ok)throw Error(res.status);plan=await res.json();if(!plan.days[first]||!plan.days[last])throw Error("Invalid plan");const d=todayISO();chosen=d<first?first:d>last?last:d;$("updated").textContent="Plan updated "+fmt(plan.updated,{month:"short",day:"numeric",year:"numeric"});$("status").classList.add("hidden");$("app").classList.remove("hidden");render()}catch(e){$("status").textContent="Couldn’t load the plan. Refresh to try again."}}
 load();
+
+function showBackupStatus(state){
+ const cl=state.kind==="ok"?"ok":state.kind==="error"?"error":"";
+ $("backup-status").textContent=state.message;$("backup-status").className="backup-status "+cl;
+ $("backup-dot").className="backup-dot "+cl;
+ $("backup-summary").textContent=state.kind==="ok"?state.message:state.account?state.message:"On this device only · enable backup";
+ $("backup-summary").className="backup-status-summary "+cl;
+ $("backup-login").classList.toggle("hidden",state.signedIn);
+ $("backup-signed-in").classList.toggle("hidden",!state.signedIn);
+ $("backup-account").textContent=state.email?"Signed in as "+state.email:"Signed in";
+ if(state.email&&!$("backup-email").value)$("backup-email").value=state.email;
+}
+function feedback(text){$("backup-feedback").textContent=text}
+$("backup-toggle").addEventListener("click",()=>{let open=$("backup-panel").classList.toggle("hidden")===false;$("backup-toggle").setAttribute("aria-expanded",String(open));});
+async function action(button,fn){button.disabled=true;feedback("");try{await fn()}catch(e){feedback(e.message||"Something went wrong. Try again.")}finally{button.disabled=false}}
+$("send-code").addEventListener("click",e=>action(e.currentTarget,async()=>{const email=$("backup-email").value.trim();if(!$("backup-email").checkValidity()||!email)throw Error("Enter a valid email.");await syncStore.sendCode(email);$("code-section").classList.remove("hidden");feedback("Check your email for the sign-in code.");$("backup-code").focus()}));
+$("verify-code").addEventListener("click",e=>action(e.currentTarget,async()=>{await syncStore.signIn($("backup-email").value,$("backup-code").value);$("backup-code").value="";$("code-section").classList.add("hidden")}));
+$("sync-now").addEventListener("click",e=>action(e.currentTarget,()=>syncStore.sync()));
+$("sign-out").addEventListener("click",e=>action(e.currentTarget,async()=>{await syncStore.signOut();feedback("Signed out. Your account data is kept separately on this device. Sign in again to see it.")}));
+$("export-backup").addEventListener("click",()=>{try{const payload=syncStore.exportBackup(),blob=new Blob([JSON.stringify(payload,null,2)],{type:"application/json"}),url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="daily-plan-"+todayISO()+".json";document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);feedback("Save the JSON file somewhere safe, such as iCloud Drive.")}catch(e){feedback("Could not export backup: "+e.message)}});
+$("import-backup").addEventListener("change",async e=>{const file=e.target.files?.[0];if(!file)return;try{if(file.size>1048576)throw Error("Backup file is too large.");const n=syncStore.importBackup(JSON.parse(await file.text()));feedback("Imported "+n+" checkmarks. Existing progress was kept.")}catch(err){feedback("Could not import backup: "+err.message)}finally{e.target.value=""}});
+window.addEventListener("storage",e=>{if(e.key?.startsWith("daily-plan-"))syncStore.refreshLocal()});
+window.addEventListener("online",()=>syncStore.sync());document.addEventListener("visibilitychange",()=>{if(!document.hidden)syncStore.sync()});setInterval(()=>{if(!document.hidden)syncStore.sync()},60000);
+syncStore.start();
+
 let refreshing=false;async function refresh(){if(!plan||refreshing)return;refreshing=true;try{const response=await fetch("./plan.json",{cache:"no-store"});if(!response.ok)return;const next=await response.json();if(next.days?.[chosen]&&JSON.stringify(next)!==JSON.stringify(plan)){plan=next;$("updated").textContent="Plan updated "+fmt(plan.updated,{month:"short",day:"numeric",year:"numeric"});render()}}catch{}finally{refreshing=false}}
 let lastToday=todayISO();function checkDay(){const d=todayISO();if(plan&&d!==lastToday&&chosen===lastToday&&inRange(d))setDate(d);if(plan&&d!==lastToday&&activeView!=="daily")renderGoals();lastToday=d;}document.addEventListener("visibilitychange",()=>{if(!document.hidden){checkDay();refresh()}});setInterval(checkDay,30000);
 </script>
 </body></html>
+

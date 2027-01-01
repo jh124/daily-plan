@@ -20,6 +20,16 @@ main{max-width:560px;padding:calc(17px + env(safe-area-inset-top)) 16px calc(28p
 .summary{display:flex;justify-content:space-between;align-items:center;gap:10px;background:var(--green);color:#fff;border-radius:18px;padding:13px 16px;margin-bottom:13px}.summary small{display:block;color:#cbded1;font-size:12px}.summary strong{font-size:15px}.meter{background:#ffffff29;border-radius:10px;width:84px;height:7px;overflow:hidden;flex-shrink:0}.meter div{height:100%;background:#e6c290;border-radius:10px;transition:width .25s ease}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:19px;padding:15px 16px;margin-bottom:12px;box-shadow:var(--shadow)}.card-header{display:flex;align-items:center;gap:10px;margin-bottom:9px}.card-icon{width:34px;height:34px;border-radius:10px;background:var(--green-light);color:var(--green);display:grid;place-items:center;flex-shrink:0}.card h2{font-size:18px;line-height:1.2;letter-spacing:-.02em;margin:0}.count{margin-left:auto;color:var(--muted);font-size:12px;font-weight:600}.row{display:flex;gap:11px;align-items:center;border:0;background:transparent;width:100%;text-align:left;padding:11px 0;border-top:1px solid #ecece5;min-height:54px}.row:first-of-type{border-top:0}.row-text{flex:1;min-width:0}.row-label{display:block;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.065em;color:var(--muted);margin-bottom:2px}.row-main{display:block;font-weight:550;font-size:16px;overflow-wrap:anywhere}.check{width:23px;height:23px;border-radius:7px;border:1.5px solid #c9cec3;display:grid;place-items:center;flex-shrink:0;color:white}.row[aria-pressed=true] .check{background:var(--green);border-color:var(--green)}.row[aria-pressed=true] .row-main{color:var(--muted);text-decoration:line-through}.row[aria-pressed=false] .check svg{visibility:hidden}.row[aria-pressed=true] .check svg{visibility:visible}.run-number{font:600 35px/1 var(--serif);letter-spacing:-.045em}.run-number small{font:600 13px/1.3 -apple-system,BlinkMacSystemFont,system-ui;color:var(--muted);letter-spacing:0}.run-kind{display:block;color:var(--green);font-weight:650;font-size:13px;margin-top:5px}.rest{color:var(--muted);font-size:14px;padding:9px 0}.note{font-size:13px;line-height:1.45;color:#626b60;padding:10px 12px;border-radius:11px;background:#f2f3eb;margin-top:8px}.note:empty{display:none}.footer{text-align:center;color:var(--muted);font-size:11px;line-height:1.7;margin:19px 0 6px}.footer a{color:var(--muted);text-underline-offset:3px}.empty{padding:28px 8px;text-align:center;color:var(--muted)}.status{color:var(--muted);padding:40px 16px;text-align:center}.hidden{display:none!important}svg{display:block}
 @media(min-width:480px){main{padding-left:24px;padding-right:24px}.card{padding:19px 20px}.week{gap:8px}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.view-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px;margin:0 0 19px;background:#e7e9df;border:1px solid #dce0d4;border-radius:15px}
+.view-nav button{border:0;border-radius:11px;min-height:44px;padding:8px 2px;background:transparent;font-size:14px;font-weight:700;color:#606d60}
+.view-nav button[aria-pressed=true]{background:var(--paper);color:var(--green);box-shadow:0 1px 5px #273e2a13}
+.goal-title{font:600 31px/1.15 var(--serif);letter-spacing:-.035em;margin:0 0 4px}.goal-sub{font-size:14px;color:var(--muted);margin:0 0 16px}
+.goal-hero{background:var(--green);border-radius:19px;padding:19px 17px;color:#fff;margin-bottom:12px;box-shadow:var(--shadow)}
+.goal-hero .eyebrow{color:#d0e2d4}.goal-big{font:600 39px/1.1 var(--serif);letter-spacing:-.035em;margin:7px 0 4px}.goal-big small{font:500 14px/1.3 system-ui;color:#d0e2d4;letter-spacing:0}
+.goal-hero .goal-caption{color:#d0e2d4;font-size:13px;margin:0 0 12px}.goal-hero .goal-track{background:#ffffff25}.goal-hero .goal-fill{background:#e6c290}.goal-mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.mini-card{background:var(--paper);border:1px solid var(--line);border-radius:17px;box-shadow:var(--shadow);padding:14px;min-width:0}.mini-number{font:600 27px/1.15 var(--serif);letter-spacing:-.035em;white-space:nowrap}.mini-label{font-size:12px;font-weight:650;color:var(--muted);margin-top:4px}
+.goal-track{height:8px;background:#e6e9df;border-radius:10px;overflow:hidden}.goal-fill{height:100%;background:var(--green);border-radius:10px;transition:width .2s ease}.goal-line{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:6px}.goal-line strong{font-size:14px}.goal-line span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.goal-block{padding:12px 0;border-bottom:1px solid #ecece5}.goal-block:last-child{border:0;padding-bottom:0}.goal-detail{font-size:12px;color:var(--muted);margin:6px 0 0}.goal-header{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:4px}.goal-header .count{margin-left:0}.goal-status{font-size:12px;font-weight:650;color:var(--green);margin:7px 0 0}.goal-status.behind{color:#9b5736}
+.monthly{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;align-items:end;margin:18px 0 3px}.month{min-width:0;display:flex;flex-direction:column;align-items:center;gap:6px}.month-tower{height:100px;width:100%;display:flex;align-items:end;justify-content:center}.month-plan{position:relative;width:100%;max-width:29px;background:#e5eadf;border-radius:5px 5px 2px 2px;overflow:hidden}.month-done{position:absolute;bottom:0;left:0;right:0;background:var(--green);border-radius:4px 4px 1px 1px}.month-label{font-size:10px;color:var(--muted);font-weight:650}.chart-legend{display:flex;align-items:center;gap:15px;font-size:11px;color:var(--muted);margin:10px 0 0}.chart-legend span{display:flex;align-items:center;gap:5px}.chart-swatch{width:10px;height:10px;border-radius:3px;background:var(--green)}.chart-swatch.planned{background:#e5eadf;border:1px solid #dce1d6}.next-milestone{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.milestone-date{font-size:13px;color:var(--muted)}.milestone-number{font:600 26px/1.1 var(--serif);color:var(--green);white-space:nowrap}.progress-note{font-size:12px;color:var(--muted);margin:10px 2px 0;line-height:1.5}
 </style>
 </head>
 <body>
@@ -27,6 +37,8 @@ main{max-width:560px;padding:calc(17px + env(safe-area-inset-top)) 16px calc(28p
 <header class="brand"><div class="wordmark"><span class="mark" aria-hidden="true"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 15l3 3 5-6"/></svg></span>Daily Plan</div><span class="year">2027</span></header>
 <div id="status" class="status" role="status">Loading your plan…</div>
 <div id="app" class="hidden">
+<nav class="view-nav" aria-label="Plan views"><button type="button" data-view="daily" aria-pressed="true">Daily</button><button type="button" data-view="reading" aria-pressed="false">Reading</button><button type="button" data-view="running" aria-pressed="false">Running</button></nav>
+<div id="daily-view">
 <div class="date-top"><div><p class="eyebrow" id="relative"></p><h1 class="date-title" id="date-title"></h1></div><button class="today-btn" id="today">Today</button></div>
 <div class="navigator"><button class="arrow" id="prev" aria-label="Previous day">‹</button><label class="date-picker"><span id="picker-label">Choose date</span><input id="date-input" type="date" min="2027-01-01" max="2027-12-31" aria-label="Choose date"></label><button class="arrow" id="next" aria-label="Next day">›</button></div>
 <div class="week" id="week" aria-label="Week of selected day"></div>
@@ -34,12 +46,19 @@ main{max-width:560px;padding:calc(17px + env(safe-area-inset-top)) 16px calc(28p
 <section class="card" id="reading-card"><div class="card-header"><span class="card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v16M3 4c4-1 6 0 9 2 3-2 5-3 9-2v15c-4-1-6 0-9 2-3-2-5-3-9-2z"/></svg></span><h2>Reading</h2><span class="count" id="reading-count"></span></div><div id="readings"></div><div id="reading-note" class="note"></div></section>
 <section class="card" id="run-card"><div class="card-header"><span class="card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="4" r="2"/><path d="m7 10 4-3 4 2 3 4h3M12 10l-3 6-5 1m8-3 3 3 1 5"/></svg></span><h2>Running</h2><span class="count" id="run-count"></span></div><div id="run"></div><div id="run-note" class="note"></div></section>
 <section class="card" id="workout-card"><div class="card-header"><span class="card-icon" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 5H4v14h3zM17 5h3v14h-3zM7 12h10M2 9v6M22 9v6"/></svg></span><h2>Workout</h2><span class="count" id="workout-count"></span></div><div id="workouts"></div></section>
+</div>
+<section id="reading-view" class="hidden" aria-labelledby="reading-goal-title">
+<p class="eyebrow">2027 goals</p><h1 id="reading-goal-title" class="goal-title">Reading progress</h1><p class="goal-sub">The Bible and William Ames, one day at a time.</p>
+<div id="reading-goals"></div></section>
+<section id="running-view" class="hidden" aria-labelledby="running-goal-title">
+<p class="eyebrow">2027 goals</p><h1 id="running-goal-title" class="goal-title">Road to 26.2</h1><p class="goal-sub">Marathon training progress</p>
+<div id="running-goals"></div></section>
 <footer class="footer"><span id="updated"></span><br>Checkmarks are saved on this device only.<br><a href="https://github.com/jh124/daily-plan">Source repository</a></footer>
 </div>
 </main>
 <script type="module">
 const $=id=>document.getElementById(id), MS=86400000, first="2027-01-01", last="2027-12-31";
-let plan, chosen, records={};
+let plan, chosen, records={}, activeView="daily";
 const KEY="daily-plan-checkmarks-2027";
 try{records=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch{}
 const stamp=d=>Date.parse(d+"T00:00:00Z"), shift=(d,n)=>new Date(stamp(d)+n*MS).toISOString().slice(0,10), inRange=d=>d>=first&&d<=last;
@@ -64,24 +83,86 @@ function render(){
  $("run").innerHTML=data.run?row(key("run",data.run.kind+data.run.miles),data.run.miles+" miles","",'<span class="run-number">'+data.run.miles+' <small>mi</small></span><span class="run-kind">'+esc(data.run.kind)+'</span>'):'<div class="rest">'+esc(data.runNote||"No run scheduled.")+'</div>';
  $("run-note").textContent=data.notes.filter(n=>n.includes("Silver Comet")||n.includes("conversational")).join(" ");
  $("workouts").innerHTML=data.workouts.length?data.workouts.map(x=>row(key("workout",x),x)).join(""):'<div class="rest">'+(data.run?.miles===26.2?"Race day · no extra workout.":"Rest day · no workout scheduled.")+'</div>';
- updateProgress()
+ updateProgress();
+ if(activeView!=="daily")renderGoals()
 }
 function updateProgress(){
- const rows=Array.from(document.querySelectorAll(".row")), completed=rows.filter(e=>e.getAttribute("aria-pressed")==="true").length,pct=rows.length?Math.round(completed*100/rows.length):0;
+ const rows=Array.from($("daily-view").querySelectorAll(".row")), completed=rows.filter(e=>e.getAttribute("aria-pressed")==="true").length,pct=rows.length?Math.round(completed*100/rows.length):0;
  $("progress-title").textContent=completed===rows.length&&rows.length?"All done!":"Your plan";
  $("progress-detail").textContent=completed+" of "+rows.length+" completed";
  $("bar").style.width=pct+"%";$("bar").parentElement.setAttribute("aria-valuenow",pct);
  for(const [group,count] of [["readings","reading-count"],["run","run-count"],["workouts","workout-count"]]){const r=[...$(group).querySelectorAll(".row")];$(count).textContent=r.length?r.filter(e=>e.getAttribute("aria-pressed")==="true").length+"/"+r.length:"";}
 }
 $("app").addEventListener("click",e=>{
+ const tab=e.target.closest("[data-view]");if(tab){setView(tab.dataset.view);return}
  const row=e.target.closest(".row");
  if(row){const id=row.dataset.id, current=new Set(records[chosen]||[]);current.has(id)?current.delete(id):current.add(id);records[chosen]=[...current];try{localStorage.setItem(KEY,JSON.stringify(records))}catch{}row.setAttribute("aria-pressed",current.has(id));updateProgress();return}
  const date=e.target.closest("[data-date]");if(date)setDate(date.dataset.date)
 });
 $("prev").addEventListener("click",()=>setDate(shift(chosen,-1)));$("next").addEventListener("click",()=>setDate(shift(chosen,1)));$("today").addEventListener("click",()=>setDate(todayISO()<first?first:todayISO()>last?last:todayISO()));$("date-input").addEventListener("change",e=>setDate(e.target.value));
+
+function setView(view){
+ if(!["daily","reading","running"].includes(view))return;
+ activeView=view;
+ for(const name of ["daily","reading","running"])$(name+"-view").classList.toggle("hidden",view!==name);
+ document.querySelectorAll("[data-view]").forEach(el=>el.setAttribute("aria-pressed",String(el.dataset.view===view)));
+ if(view!=="daily")renderGoals();
+}
+const total=(list,fn=x=>x)=>list.reduce((sum,x)=>sum+fn(x),0);
+const pct=(a,b)=>b?Math.round(100*a/b):0;
+const num=n=>Number(n.toFixed(2)).toLocaleString("en-US",{maximumFractionDigits:2});
+const completed=(date,id)=>Array.isArray(records[date])&&records[date].includes(id);
+function track(a,b,label){let n=Math.max(0,Math.min(100,pct(a,b)));return '<div class="goal-track" role="progressbar" aria-label="'+esc(label)+'" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+n+'"><div class="goal-fill" style="width:'+n+'%"></div></div>'}
+function line(label,a,b,unit,detail=""){return '<div class="goal-block"><div class="goal-line"><strong>'+esc(label)+'</strong><span>'+num(a)+' / '+num(b)+' '+esc(unit)+'</span></div>'+track(a,b,label)+(detail?'<p class="goal-detail">'+esc(detail)+'</p>':'')+'</div>'}
+function mini(n,label){return '<div class="mini-card"><div class="mini-number">'+esc(n)+'</div><div class="mini-label">'+esc(label)+'</div></div>'}
+function dueStatus(entries,now,unit){const due=entries.filter(r=>r.date<now),missed=due.filter(r=>!r.done).length;return '<p class="goal-status'+(missed?' behind':'')+'">'+(missed?num(missed)+' past '+unit+' not checked off':'All past '+unit+' checked off')+'</p>'}
+function renderGoals(){
+ if(!plan)return;
+ const now=todayISO(), dayRows=Object.entries(plan.days).sort(([a],[b])=>a.localeCompare(b));
+ if(activeView==="reading"){
+  const r=dayRows.flatMap(([date,d])=>d.reading.map(x=>({...x,date,done:completed(date,key(x.id,x.text))})));
+  const done=r.filter(x=>x.done).length;
+  const group=(id,starts)=>r.filter(x=>x.id===id&&(!starts||x.text.startsWith(starts)));
+  function groupLine(id,label,unit,starts,detail){const g=group(id,starts);return line(label,g.filter(x=>x.done).length,g.length,unit,detail)}
+  function repeated(id,label,detail){
+   const g=group(id), distinct=new Set(g.map(x=>x.text)).size, read=g.filter(x=>x.done), unique=new Set(read.map(x=>x.text)).size;
+   return line(label,read.length,g.length,"readings",unique+" of "+distinct+" distinct "+detail+" read at least once.");
+  }
+  const fullyRead=dayRows.filter(([date,d])=>d.reading.length&&d.reading.every(x=>completed(date,key(x.id,x.text)))).length;
+  const ames=group("ames"), past=r.filter(x=>x.date<now);
+  $("reading-goals").innerHTML='<div class="goal-hero"><p class="eyebrow">Annual reading plan</p><div class="goal-big">'+pct(done,r.length)+'% <small>complete</small></div><p class="goal-caption">'+num(done)+' of '+num(r.length)+' scheduled readings checked off</p>'+track(done,r.length,"Annual reading progress")+'</div><div class="goal-mini">'+mini(fullyRead,"Full reading days")+mini(past.filter(x=>x.done).length+" / "+past.length,"Past readings completed")+'</div>'+
+   '<div class="card"><div class="goal-header"><h2>Bible</h2><span class="count">2027</span></div>'+
+   groupLine("ot","Old Testament","days",null,"Two reading units per day; short books are read together.")+
+   repeated("psalm","Psalms","psalm readings (Psalm 119 sections count separately)")+
+   repeated("proverbs","Proverbs","chapters")+
+   groupLine("nt","New Testament","chapters",null,"Includes the second reading of each Gospel.")+'</div>'+
+   '<div class="card"><div class="goal-header"><h2>William Ames</h2><span class="count">'+ames.filter(x=>x.done).length+' / '+ames.length+'</span></div>'+
+   groupLine("ames","Marrow of Theology","chapters","Marrow")+
+   groupLine("ames","Cases of Conscience","chapters","Cases")+
+   groupLine("ames","Substance","readings","Substance")+'</div><div class="card"><h2>Keeping up</h2>'+dueStatus(r,now,"readings")+'<p class="goal-detail">Past days only. Today is not counted as overdue.</p></div>';
+ }
+ if(activeView==="running"){
+  const runs=dayRows.filter(([,d])=>d.run).map(([date,d])=>({date,...d.run,done:completed(date,key("run",d.run.kind+d.run.miles))}));
+  const finished=runs.filter(x=>x.done), mileage=total(finished,x=>x.miles), scheduled=total(runs,x=>x.miles), longest=Math.max(0,...finished.map(x=>x.miles));
+  const race=runs.find(x=>x.kind.includes("Marathon"));const next=runs.find(x=>x.date>=now&&!x.done);
+  const months=Array.from({length:12},(_,i)=>{
+    const entries=runs.filter(x=>Number(x.date.slice(5,7))===i+1);
+    return {name:new Intl.DateTimeFormat("en-US",{month:"long",timeZone:"UTC"}).format(new Date(Date.UTC(2027,i,1))),planned:total(entries,x=>x.miles),done:total(entries.filter(x=>x.done),x=>x.miles)}
+  });
+  const max=Math.max(1,...months.map(m=>m.planned));
+  const chart=months.map(m=>'<div class="month" title="'+esc(m.name)+': '+num(m.done)+' / '+num(m.planned)+' planned miles" aria-label="'+esc(m.name)+': '+num(m.done)+' of '+num(m.planned)+' planned miles"><div class="month-tower"><div class="month-plan" style="height:'+Math.max(2,m.planned/max*100)+'px"><div class="month-done" style="height:'+(m.planned?100*m.done/m.planned:0)+'%"></div></div></div><span class="month-label">'+m.name.slice(0,3)+'</span></div>').join("");
+  let raceCaption=race?(race.done?"Marathon checked off!":fmt(race.date,{month:"long",day:"numeric"})+" · provisional race date"):"Marathon date not scheduled";
+  if(race&&!race.done&&now<=race.date)raceCaption+=" · "+Math.round((stamp(race.date)-stamp(now))/MS)+" days to go";
+  $("running-goals").innerHTML='<div class="goal-hero"><p class="eyebrow">Completed scheduled mileage</p><div class="goal-big">'+num(mileage)+' <small>/ '+num(scheduled)+' mi</small></div><p class="goal-caption">'+pct(mileage,scheduled)+'% of scheduled miles · '+esc(raceCaption)+'</p>'+track(mileage,scheduled,"Scheduled mileage completed")+'</div><div class="goal-mini">'+mini(finished.length+" / "+runs.length,"Runs completed")+mini(num(longest)+" mi","Longest completed run")+'</div>'+
+  '<div class="card"><div class="goal-header"><h2>Monthly mileage</h2><span class="count">2027</span></div><div class="monthly">'+chart+'</div><div class="chart-legend"><span><i class="chart-swatch"></i>Completed</span><span><i class="chart-swatch planned"></i>Scheduled</span></div><div class="goal-block"><p class="goal-detail">Mileage credited from completed checkmarks, not actual Strava distances. November and December are not planned yet.</p></div></div>'+
+  '<div class="card"><h2>Training consistency</h2>'+dueStatus(runs.filter(x=>!x.kind.includes("Optional")),now,"runs")+(next?'<div class="goal-block"><div class="next-milestone"><div><strong>Next scheduled run</strong><div class="milestone-date">'+esc(fmt(next.date,{weekday:"short",month:"short",day:"numeric"}))+' · '+esc(next.kind)+'</div></div><span class="milestone-number">'+num(next.miles)+' mi</span></div></div>':'')+
+  (race?'<div class="goal-block"><div class="goal-line"><strong>Marathon target</strong><span>'+num(race.miles)+' mi</span></div><p class="goal-detail">'+esc(raceCaption)+'</p></div>':'')+'</div>';
+ }
+}
+
 async function load(){try{const res=await fetch("./plan.json",{cache:"no-store"});if(!res.ok)throw Error(res.status);plan=await res.json();if(!plan.days[first]||!plan.days[last])throw Error("Invalid plan");const d=todayISO();chosen=d<first?first:d>last?last:d;$("updated").textContent="Plan updated "+fmt(plan.updated,{month:"short",day:"numeric",year:"numeric"});$("status").classList.add("hidden");$("app").classList.remove("hidden");render()}catch(e){$("status").textContent="Couldn’t load the plan. Refresh to try again."}}
 load();
 let refreshing=false;async function refresh(){if(!plan||refreshing)return;refreshing=true;try{const response=await fetch("./plan.json",{cache:"no-store"});if(!response.ok)return;const next=await response.json();if(next.days?.[chosen]&&JSON.stringify(next)!==JSON.stringify(plan)){plan=next;$("updated").textContent="Plan updated "+fmt(plan.updated,{month:"short",day:"numeric",year:"numeric"});render()}}catch{}finally{refreshing=false}}
-let lastToday=todayISO();function checkDay(){const d=todayISO();if(plan&&d!==lastToday&&chosen===lastToday&&inRange(d))setDate(d);lastToday=d;}document.addEventListener("visibilitychange",()=>{if(!document.hidden){checkDay();refresh()}});setInterval(checkDay,30000);
+let lastToday=todayISO();function checkDay(){const d=todayISO();if(plan&&d!==lastToday&&chosen===lastToday&&inRange(d))setDate(d);if(plan&&d!==lastToday&&activeView!=="daily")renderGoals();lastToday=d;}document.addEventListener("visibilitychange",()=>{if(!document.hidden){checkDay();refresh()}});setInterval(checkDay,30000);
 </script>
 </body></html>

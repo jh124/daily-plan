@@ -1,6 +1,6 @@
 {
-  "name": "Daily Plan",
-  "short_name": "Daily Plan",
+  "name": "Lock In",
+  "short_name": "Lock In",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
